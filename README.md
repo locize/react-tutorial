@@ -21,6 +21,8 @@ This can be done on-demand or on the CI-Server or before deploying the app.
 ## use the [locize-cli](https://github.com/locize/locize-cli)
 Use the `npm run syncLocales` script to synchronize your [local repository](https://github.com/locize/react-tutorial/tree/main/step_1/public/locales) with what is published on locize.
 
+The `syncLocales` script carries no API key: it reads yours from `LOCIZE_API_KEY` in the environment, or `apiKey` in a `.locize` file.
+
 Alternatively, you can also use the `npm run downloadLocales` script to always download the published locize translations to your [local repository](https://github.com/locize/react-tutorial/tree/main/step_1/public/locales) before bundling your app.
 
 
@@ -35,7 +37,7 @@ This means you can change the translations without the need to adapt and deploy 
 
 ## What to do to reach this step:
 1. install [i18next-locize-backend](https://github.com/locize/i18next-locize-backend)
-2. adapt the [i18next config](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js), make sure you copy the [project-id](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js#L7) and [api-key](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js#L8) from within your locize project.
+2. adapt the [i18next config](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js), make sure you copy the [project-id](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js#L7) from within your locize project, and put the [api-key](https://github.com/locize/react-tutorial/tree/main/step_2/src/i18n.js#L8) into a git-ignored `.env.development.local` in the step's folder (`step_2/`, and again in `step_3/` and `step_4/`) as `REACT_APP_LOCIZE_APIKEY=...`; without it the app still loads its translations, but new keys are not saved to locize.
 3. remove the local locales (i.e. /public/locales)
 4. [get the available languages dynamically](https://github.com/locize/react-tutorial/tree/main/step_2/src/App.js#L31) and [render the language switcher accordingly](https://github.com/locize/react-tutorial/tree/main/step_2/src/App.js#L45)
 
