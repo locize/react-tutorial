@@ -15,7 +15,7 @@ This can be done on-demand or on the CI-Server or before deploying the app.
 ## What to do to reach this step:
 1. in locize: signup at https://locize.app/register and [login](https://www.locize.com/docs/create-a-user-account)
 2. in locize: [create a new project](https://www.locize.com/docs/add-a-new-project)
-3. in locize: add "de" as additional language (this can also be done via [API](https://www.locize.com/docs/api#add-new-language))
+3. in locize: add "de" as additional language (this can also be done via [API](https://www.locize.com/docs/integration/api#add-a-new-language-to-a-project))
 4. install the [locize-cli](https://github.com/locize/locize-cli)
 
 ## use the [locize-cli](https://github.com/locize/locize-cli)
@@ -67,7 +67,7 @@ Now, we prepare the app for [going to production](https://www.locize.com/docs/go
 
 ## What to do to reach this step:
 1. in locize: create a dedicated version for production
-2. in locize: Do not enable auto publish for that version and publish manually or via [API](https://www.locize.com/docs/api#publish-version) or via [CLI](https://github.com/locize/locize-cli#publish-version)
+2. in locize: Do not enable auto publish for that version and publish manually or via [API](https://www.locize.com/docs/integration/api#publish-a-version) or via [CLI](https://github.com/locize/locize-cli#publish-version)
 3. in locize: [enable Cache-Control max-age​](https://www.locize.com/docs/caching)
 4. adapt the [i18next config](https://github.com/locize/react-tutorial/tree/main/step_4/src/i18n.js) to read from environment specific [settings](https://github.com/locize/react-tutorial/tree/main/step_4/.env) ([development](https://github.com/locize/react-tutorial/tree/main/step_4/.env.production) vs. [production](https://github.com/locize/react-tutorial/tree/main/step_4/.env.development))
 
